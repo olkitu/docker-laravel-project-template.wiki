@@ -6,4 +6,4 @@ LOG_CHANNEL=stderr
 
 You can view then logs with `docker-compose logs` command on locally or use `docker logs [CONTAINER_ID]`
 
-Check more information in Laravel and Docker documentation
+Check more information in [Laravel](https://laravel.com/docs/8.x/logging) and [Docker](https://docs.docker.com/engine/reference/commandline/logs/) documentation.
