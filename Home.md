@@ -1,1 +1,1 @@
-Welcome to the docker-laravel-project-template wiki!
+Here our wiki have some extra instructions to use this template in container environments. 
