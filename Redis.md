@@ -9,10 +9,11 @@ redis:
   image: redis
 ```
 
-And then configure `REDIS_HOST` to enviroments
+And then configure environment variables
 
 ```
 REDIS_HOST=redis
-```
 
-Change in environments the `SESSION_DRIVER`, `CACHE_DRIVER` to `redis`. 
+SESSION_DRIVER=redis
+CACHE_DRIVER=redis
+```
